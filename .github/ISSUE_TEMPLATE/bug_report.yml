@@ -1,0 +1,61 @@
+name: 🐞 问题反馈 / Bug report
+description: 程序出错、结果不对、用起来别扭
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！**请千万不要粘贴真实的学生信息**（姓名、学号、证件号、手机号、成绩等）。
+        需要示例文件时，请用"载入演示数据"或 `scripts/generate_sample_data.py` 生成的虚构数据复现，截图请先涂掉个人信息。
+        Please never include real personal data.
+  - type: input
+    id: version
+    attributes:
+      label: 程序版本 / Version
+      description: 在"设置 → 关于"中可以看到
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: 操作系统 / OS
+      options: ["Windows 11", "Windows 10", "Windows 7/8", "macOS", "Linux", "其他 / Other"]
+    validations:
+      required: true
+  - type: dropdown
+    id: feature
+    attributes:
+      label: 哪个功能 / Feature
+      options: ["学生名单", "表格合并", "提交核对", "批量生成文档", "文件整理", "截止日期", "评分计算", "学生记录", "备份与迁移", "设置 / 其他"]
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 操作步骤 / Steps to reproduce
+      placeholder: |
+        1. 打开"表格合并"
+        2. 上传了两个表格……
+        3. 点击"开始分析"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望的结果和实际的结果 / Expected vs actual
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: 日志（选填）/ Log (optional)
+      description: 数据目录下 logs/app.log 的最后几十行。日志不含个人信息，但粘贴前请再检查一遍。
+      render: text
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 隐私确认 / Privacy
+      options:
+        - label: 我确认以上内容和附件中没有真实的个人信息 / I confirm there is no real personal data here
+          required: true

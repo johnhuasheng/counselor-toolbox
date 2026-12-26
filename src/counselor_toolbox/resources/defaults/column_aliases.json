@@ -1,0 +1,57 @@
+{
+  "_comment": "列名别名表：不同学校、不同老师发的表格列名五花八门，这里列出'同一个意思'的各种写法。用户可在【设置】里增改，不需要改代码。",
+  "groups": {
+    "student_id": {
+      "label": "学号",
+      "aliases": ["学号", "学生学号", "学籍号", "学生编号", "学员编号", "学号/工号", "Student ID", "StudentID", "ID", "No.", "学号（必填）"]
+    },
+    "name": {
+      "label": "姓名",
+      "aliases": ["姓名", "学生姓名", "名字", "真实姓名", "学生名字", "您的姓名", "Name", "Student Name", "Full Name"]
+    },
+    "gender": {
+      "label": "性别",
+      "aliases": ["性别", "男/女", "Gender", "Sex"]
+    },
+    "grade": {
+      "label": "年级",
+      "aliases": ["年级", "入学年级", "届别", "级别", "Grade", "Year"]
+    },
+    "class_name": {
+      "label": "班级",
+      "aliases": ["班级", "班级名称", "所在班级", "行政班", "行政班级", "班别", "Class"]
+    },
+    "major": {
+      "label": "专业",
+      "aliases": ["专业", "专业名称", "所学专业", "Major"]
+    },
+    "dormitory": {
+      "label": "宿舍",
+      "aliases": ["宿舍", "宿舍号", "寝室", "寝室号", "宿舍房间", "住宿信息", "Dormitory", "Dorm"]
+    },
+    "phone": {
+      "label": "手机号",
+      "aliases": ["手机号", "手机", "手机号码", "联系电话", "电话", "电话号码", "联系方式", "Phone", "Mobile", "Tel"]
+    },
+    "father_phone": {
+      "label": "父亲手机号",
+      "aliases": ["父亲手机号", "父亲手机", "父亲手机号码", "父亲电话", "父亲联系电话", "父亲联系方式", "父亲电话号码", "爸爸手机号", "爸爸电话", "爸爸联系方式", "父手机号", "父电话", "父亲（手机号）", "Father Phone", "Father's Phone", "Father Mobile"]
+    },
+    "mother_phone": {
+      "label": "母亲手机号",
+      "aliases": ["母亲手机号", "母亲手机", "母亲手机号码", "母亲电话", "母亲联系电话", "母亲联系方式", "母亲电话号码", "妈妈手机号", "妈妈电话", "妈妈联系方式", "母手机号", "母电话", "母亲（手机号）", "Mother Phone", "Mother's Phone", "Mother Mobile"]
+    },
+    "id_number": {
+      "label": "身份证号",
+      "aliases": ["身份证号", "身份证", "身份证号码", "证件号", "证件号码", "公民身份号码", "ID Number", "ID Card"]
+    },
+    "notes": {
+      "label": "备注",
+      "aliases": ["备注", "说明", "Notes", "Remark", "Remarks"]
+    },
+    "submit_time": {
+      "label": "提交时间",
+      "aliases": ["提交时间", "提交日期", "填写时间", "填报时间", "答题时间", "提交答卷时间", "开始答题时间", "时间戳", "Submit Time", "Submitted At", "Timestamp"]
+    }
+  }
+}

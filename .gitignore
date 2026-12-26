@@ -1,0 +1,48 @@
+# ---- 用户数据：绝不提交 / user data: never commit ----
+data/
+userdata/
+CounselorToolbox-data/
+辅导员工具箱输出/
+*输出*/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+key.bin
+*.ctbak
+logs/
+*.log
+# 防止误把真实名单放进仓库：只允许 examples/ 下由脚本生成的样例
+/*.xlsx
+/*.xls
+/*.csv
+/*.docx
+
+# ---- 打包产物 / build outputs ----
+build/
+dist/
+*.spec.bak
+release/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# ---- 编辑器 / OS ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*
+.claude/settings.local.json

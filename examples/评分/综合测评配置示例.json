@@ -1,0 +1,57 @@
+{
+  "name": "综合测评（示例规则，请按本校文件修改）",
+  "id_column": "学号",
+  "name_column": "姓名",
+  "group_column": "班级",
+  "rank_scope": "all",
+  "items": [
+    {
+      "column": "学业成绩",
+      "weight": 0.6
+    },
+    {
+      "column": "德育成绩",
+      "weight": 0.25
+    },
+    {
+      "column": "体育成绩",
+      "weight": 0.15
+    }
+  ],
+  "bonus_rules": [
+    {
+      "description": "每获得一次校级奖励加 2 分，最多 6 分",
+      "column": "校级奖励次数",
+      "type": "per_unit",
+      "points": 2,
+      "cap": 6
+    },
+    {
+      "description": "担任班干部加 1 分",
+      "column": "班干部",
+      "type": "equals",
+      "value": "是",
+      "points": 1
+    },
+    {
+      "description": "有不及格课程扣 5 分",
+      "column": "不及格门数",
+      "type": "compare",
+      "op": ">=",
+      "value": 1,
+      "points": -5
+    }
+  ],
+  "bonus_cap": 10,
+  "decimals": 2,
+  "tie_break": [
+    "学业成绩"
+  ],
+  "publish_columns": [
+    "学号",
+    "姓名",
+    "班级"
+  ],
+  "mask_id": true,
+  "mask_name": false
+}

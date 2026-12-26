@@ -1,0 +1,16 @@
+{
+  "language": "zh-CN",
+  "output_dir": "",
+  "reminder_template": "",
+  "reminder_style": "by_class",
+  "rename_pattern": "{学号}-{姓名}-{材料名}",
+  "docgen_filename_pattern": "{学号}-{姓名}",
+  "urgency": {
+    "urgent_hours": 24,
+    "soon_days": 3,
+    "upcoming_days": 7
+  },
+  "export_mask_default": true,
+  "column_aliases": null,
+  "shortcut_hint_dismissed": false
+}

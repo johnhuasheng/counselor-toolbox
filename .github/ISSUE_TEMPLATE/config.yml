@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 🔒 安全漏洞 / Security vulnerability
+    url: https://github.com/YOUR_GITHUB_NAME/counselor-toolbox/security/advisories/new
+    about: 请私密报告，不要公开提交 / Please report privately
+  - name: 📖 用户手册 / User manual
+    url: https://github.com/YOUR_GITHUB_NAME/counselor-toolbox/blob/main/docs/用户手册.md
+    about: 常见问题可能已有答案 / Your question may already be answered
