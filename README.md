@@ -1,3 +1,21 @@
+# 辅导员工具箱
+
+在本地整理学生事务材料，按名单核对收交情况、合并表格、批量生成文档，并用虚构样例练习工作流程。
+
+[手机与电脑浏览](https://johnhuasheng.github.io/project-gallery/counselor-toolbox/) · [作品目录](https://johnhuasheng.github.io/project-gallery/)
+
+## 从这里开始
+
+- [使用手册](https://github.com/johnhuasheng/counselor-toolbox/blob/main/docs/%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C.md)
+- [样例说明](https://github.com/johnhuasheng/counselor-toolbox/blob/main/examples/README.md)
+- [程序源码](https://github.com/johnhuasheng/counselor-toolbox/tree/main/src)
+
+手机可阅读说明并查看项目资料。完整功能需要在电脑上安装依赖或连接相应设备。
+
+---
+
+## 原项目文档
+
 <div align="center">
 
 # 🧰 辅导员工具箱
